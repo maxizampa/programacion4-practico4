@@ -22,6 +22,7 @@ public class SocioRequestDTO {
     private String apellido;
 
     // Solo al crear. Al actualizar no se valida
+    // usando la validacion personalizada
     @DniValido(groups = OnCreate.class, message = "{socio.dni.invalido}") 
     @NotBlank(groups = OnCreate.class, message = "{socio.dni.obligatorio}")
     private String dni;

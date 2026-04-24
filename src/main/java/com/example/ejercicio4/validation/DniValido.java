@@ -10,6 +10,7 @@ import java.lang.annotation.*;
 @Retention(RetentionPolicy.RUNTIME)
 @Constraint(validatedBy = DniValidator.class)
 public @interface DniValido {
+    //mensaje por defecto 
     String message() default "{dni.invalido}";
     Class<?>[] groups() default {};
     Class<? extends Payload>[] payload() default {};
