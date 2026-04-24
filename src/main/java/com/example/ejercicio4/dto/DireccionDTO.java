@@ -6,7 +6,7 @@ import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Pattern;
 import jakarta.validation.constraints.Size;
 
-
+// validacion en cascada
 @Data
 public class DireccionDTO {
     @NotBlank(message = "{direccion.calle.obligatoria}")
